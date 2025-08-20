@@ -69,6 +69,5 @@ class SecurityController extends AbstractController
         return $this->render('security/inscription.html.twig', [
           'userForm' => $form->createView(), //envoie du formulaire en VUE
         ]);
-        
     }
 }
